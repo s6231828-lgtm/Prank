@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA CHAKKA</title>
+    <style>
+        /* This style block is for designing the page */
+        body {
+            text-align: center; /* Centers all the text and buttons */
+        }
+        h1 {
+            color: #333; /* Changes the title color */
+        }
+        img {
+            max-width: 80%;   /* Makes sure the image is not too wide */
+            height: auto;     /* Maintains the image's original proportions */
+            display: block;
+            margin-left: auto;  /* These two lines center the image */
+            margin-right: auto;
+            margin-top: 20px;   /* Adds some space above and below the image */
+            margin-bottom: 20px;
+            border: 3px solid #555; /* Adds a border around the image */
+            border-radius: 10px;    /* Makes the corners of the image round */
+            cursor: pointer; /* यह माउस को इमेज पर ले जाने पर हाथ जैसा कर्सर दिखाता है */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>NASA CHAKKA</h1>
+
+    <!-- इमेज को एक id दी गई है और onclick इवेंट जोड़ा गया है -->
+    <img src="NASA.PNG" alt="NASA Image" id="nasaImage">
+
+    <!-- 'autoplay' हटा दिया गया है और एक id दी गई है -->
+    <audio id="chakkaSound">
+        <source src="CHAKKA.MP3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        // JavaScript के द्वारा इमेज और ऑडियो एलिमेंट्स को चुनना
+        const image = document.getElementById('nasaImage');
+        const sound = document.getElementById('chakkaSound');
+
+        // इमेज पर क्लिक होने पर फंक्शन चलाने के लिए Event Listener जोड़ना
+        image.addEventListener('click', function() {
+            sound.play(); // ऑडियो चलाने के लिए
+        });
+    </script>
+
+</body>
+</html>
